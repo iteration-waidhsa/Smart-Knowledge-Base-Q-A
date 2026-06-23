@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+.git
+.env
+data/chroma_db
+data/uploads
+data/documents
+data/document_metadata.json
+*.md
+.pytest_cache
+venv
